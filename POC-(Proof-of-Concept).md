@@ -1,4 +1,4 @@
-Please see attached links Working with Partner Omkar Kakade
+Please see attached links Working with Partner Joe Ravalese
 
 GitHub repository: https://github.com/kakade-o/kakade-omkar-webdev/tree/webdev-project
 
