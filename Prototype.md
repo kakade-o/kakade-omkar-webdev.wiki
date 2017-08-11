@@ -17,3 +17,6 @@ Instructions for user to user relations test:
 6.)	Navigate back to  user 1 profile page using profile glyphicon in bottom right corner
 7.)	Click green favorites button
 8.)	The liked movie should appear in the favorites page
+
+
+link: https://omkar-joe-project-webdev.herokuapp.com/
